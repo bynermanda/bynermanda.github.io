@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Byan Widya Ermanda — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-studs"><i></i><i></i><i></i></div>
+    <span>Loading modules</span>
+  </div>
+
+  <canvas id="webgl"></canvas>
+
+  <nav class="nav">
+    <a href="#hero" class="logo" aria-label="Home"><i></i><i></i><i></i><i></i></a>
+    <div class="nav-links">
+      <a href="#hero" data-i="0">Home</a>
+      <a href="#projects" data-i="1">Projects</a>
+      <a href="#about" data-i="2">About</a>
+      <a href="#contact" data-i="3">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="hero" class="section">
+      <div class="hero-content">
+        <p class="eyebrow"><i></i><span id="role"></span></p>
+        <h1 id="name"></h1>
+        <p id="tagline" class="lead"></p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">Lihat Project <span>→</span></a>
+          <a href="#contact" class="btn ghost">Hubungi Saya</a>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+      <p class="tip">Klik brick untuk menyusun ulang</p>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="projects-head">
+        <p class="eyebrow"><i></i>02 — Projects</p>
+        <h2 class="title">Project Pilihan</h2>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="projects-foot">
+        <div class="gallery-controls">
+          <button class="sq" id="prev" aria-label="Sebelumnya">←</button>
+          <span id="counter">01 / 08</span>
+          <button class="sq" id="next" aria-label="Berikutnya">→</button>
+        </div>
+        <p class="hint">Drag untuk memutar · klik kartu untuk detail</p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="about-content panel">
+        <p class="eyebrow"><i></i>03 — About</p>
+        <h2 class="title" id="about-headline"></h2>
+        <p class="lead" id="about-summary"></p>
+        <ul class="highlights" id="about-highlights"></ul>
+        <div class="skills" id="skills"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="contact-content">
+        <p class="eyebrow"><i></i>04 — Contact</p>
+        <h2 class="title big">Mari membangun<br />sesuatu bersama.</h2>
+        <a id="email" class="email"></a>
+        <div class="socials">
+          <a id="github" class="btn ghost" target="_blank" rel="noopener">GitHub ↗</a>
+          <a id="linkedin" class="btn ghost" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <footer>© <span id="year"></span> · Built with Three.js</footer>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card">
+      <button class="modal-close" data-close aria-label="Tutup">×</button>
+      <div class="modal-banner" id="m-banner"><span id="m-cat"></span></div>
+      <div class="modal-body">
+        <h3 id="m-title"></h3>
+        <p class="meta" id="m-meta"></p>
+        <div class="tabs" role="tablist">
+          <button role="tab" data-tab="summary" class="active">Ringkas</button>
+          <button role="tab" data-tab="case">Studi Kasus</button>
+        </div>
+        <div class="tab-panel active" data-panel="summary"><p id="m-desc"></p></div>
+        <div class="tab-panel" data-panel="case" id="m-case"></div>
+        <div class="chips" id="m-tech"></div>
+        <div class="cta">
+          <a class="btn primary" id="m-url" target="_blank" rel="noopener">Lihat Live <span>↗</span></a>
+          <a class="btn ghost" id="m-repo" target="_blank" rel="noopener">Source Code</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
