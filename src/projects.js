@@ -33,7 +33,7 @@ export const profile = {
 export const projects = [
   {
     // Project pertama
-    title: 'Press Digital Report',
+    title: 'Digital Report PRESS DEPARTMENT',
     category: 'Web App',
     year: 2026,
     role: 'Full-Stack Developer',
@@ -93,7 +93,7 @@ export const projects = [
     repo: '#',
   },
   {
-    title: 'SMART SCAN and VERIFICATION',
+    title: 'SMART SCAN for SERVICE PART DELIVERY (TOYOTA, ADM, SUZUKI HINO)',
     category: 'Web App',
     year: 2026,
     role: 'Full-Stack Developer',
@@ -128,7 +128,7 @@ export const projects = [
     year: 2026,
     role: 'Full-Stack Developer',
     summary:
-      'Mengembangkan sistem penilaian karyawan berbasis WEB, dengan memindahkan metode paper menjadi digitalzation (paperless transfomation)',
+      'Mengembangkan sistem penilaian karyawan berbasis WEB, dengan memindahkan metode paper menjadi digitalzation (paperless transfomation) untuk pemberian BONUS dan TUNJANGAN',
     caseStudy: {
       situation:
         'Penilaian karyawan menggunakan kertas cukup banyak, setiap karyawan mempunyai form penilaian (total karyawan 600+), dan dilakuakan secara manual menggunakan excel, lalu prinout hasilnya untuk rekap secara manual oleh HRD, bahkan bisa memakan waktu 1 minggu lebih untuk menyelesaikan task tersebut',
